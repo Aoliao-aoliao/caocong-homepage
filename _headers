@@ -1,0 +1,22 @@
+# Cloudflare Pages 响应头配置（上传后自动生效，不用管它）
+# 作用：让访客浏览器缓存不常变的文件，重复访问时不再重新下载；并加上基础安全头。
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/_astro/*
+  Cache-Control: public, max-age=604800
+
+/images/*
+  Cache-Control: public, max-age=86400
+
+/background.jpg
+  Cache-Control: public, max-age=86400
+
+/mobile.jpg
+  Cache-Control: public, max-age=86400

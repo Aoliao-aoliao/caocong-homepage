@@ -1,0 +1,9 @@
+# 本地备份和工具配置，不进仓库
+.claude/
+dist/
+.wrangler/
+.dev.vars
+node_modules/
+*.log
+Thumbs.db
+.DS_Store

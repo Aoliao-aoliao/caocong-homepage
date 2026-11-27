@@ -1,0 +1,33 @@
+/* 电脑端：时钟和上下留白随屏幕高度缩放，让卡片尽量落在一屏内。
+   屏幕足够高时（约 1170px 以上）所有数值等于原始设计，没有任何变化。
+   --card-h 是卡片实际高度，由 adaptive.js 自动测量。
+   --fit 是除卡片外可用的高度，原始设计下这部分合计 523px。 */
+@media (min-width: 768px) {
+  :root { --card-h: 615px; --fit: calc(100vh - var(--card-h) - 52px); }
+
+  main[data-astro-cid-j7pv25f6] { padding-top: clamp(16px, calc(var(--fit) * 0.2447), 128px); }
+  main[data-astro-cid-j7pv25f6] > div {
+    padding-top: clamp(8px, calc(var(--fit) * 0.0612), 32px);
+    padding-bottom: 46px; /* 固定留给页脚的位置，矮屏幕滚到底时页脚不会压在卡片上 */
+  }
+  .time-display.time-display[data-astro-cid-j7pv25f6] { margin-bottom: clamp(12px, calc(var(--fit) * 0.0612), 32px); }
+
+  .time-display .time-digit[data-astro-cid-j7pv25f6] {
+    font-size: clamp(64px, calc(var(--fit) * 0.3059), 160px);
+    letter-spacing: 0.0375em;
+    min-width: 1.125em;
+  }
+  .time-display .time-digit[data-astro-cid-j7pv25f6][data-type="seconds"] {
+    font-size: clamp(45px, calc(var(--fit) * 0.2141), 112px);
+    min-width: 1.16em;
+  }
+  .time-display .time-colon[data-astro-cid-j7pv25f6] {
+    font-size: clamp(51px, calc(var(--fit) * 0.2447), 128px);
+    margin: 0 0.0625em;
+  }
+  .time-display .date-text[data-astro-cid-j7pv25f6] {
+    font-size: clamp(16px, calc(var(--fit) * 0.0551), 28.8px);
+    margin-top: clamp(6px, calc(var(--fit) * 0.0306), 16px);
+    letter-spacing: 0.21em;
+  }
+}
