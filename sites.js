@@ -27,7 +27,7 @@ const SITES = [
       { name: "导航",       url: "https://link.adbog.com",  icon: "compass", color: "purple", desc: "草丛的网址导航：常用网站与工具收藏" },
       { name: "网盘",       url: "https://cloud.adbog.com", icon: "cloud",   color: "cyan", desc: "草丛的网盘：在线文件存储与分享" },
       { name: "图床",       url: "https://image.adbog.com", icon: "image",   color: "rose", desc: "草丛的图床：免费图片上传与外链" },
-      { name: "看图",       url: "https://moe.noyc.eu",     icon: "star",    color: "pink", desc: "草丛看图：二次元插画、动漫壁纸与美图分享" },
+      { name: "看图",       url: "https://img.noyc.eu",     icon: "star",    color: "pink", desc: "草丛看图：二次元插画、动漫壁纸与美图分享" },
       { name: "虚拟卡",     url: "https://fk.noyc.eu",      icon: "card",    color: "orange", desc: "虚拟卡：虚拟信用卡开卡服务" },
       { name: "服务器监控", url: "https://vps.cccw.xyz",    icon: "server",  color: "amber", desc: "服务器监控：VPS 探针与在线状态面板" },
     ],
