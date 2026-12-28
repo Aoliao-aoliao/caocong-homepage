@@ -40,7 +40,7 @@ const SITES = [
     items: [
       { name: "聚合登录",   url: "https://u.adbog.com",       icon: "lock",  color: "blue", desc: "草丛聚合登录：QQ、微信、微博等第三方账号一站式登录接口" },
       { name: "公益机器人", url: "https://bot.noyc.eu",       icon: "chat",  color: "green", desc: "草丛公益机器人：免费的 Telegram 私聊转发机器人托管" },
-      { name: "邮箱",       url: "https://to9.us",            icon: "mail",  color: "rose", desc: "草丛 Mail：支持 IMAP、POP3、SMTP 的企业与个人邮箱" },
+      { name: "邮箱",       url: "https://github.com/Aoliao-aoliao/caocong-mail",            icon: "mail",  color: "rose", desc: "草丛 Mail：支持 IMAP、POP3、SMTP 的企业与个人邮箱" },
       { name: "临时邮箱",   url: "https://app.513399.xyz",    icon: "clock", color: "purple", desc: "临时邮箱：免注册、打开即用的一次性邮箱" },
     ],
   },
