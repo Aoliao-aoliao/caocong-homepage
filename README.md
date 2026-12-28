@@ -2,7 +2,7 @@
 
 一个好看的单页个人主页：玻璃质感卡片、实时时钟、飘动的 3D 几何体和粒子、可切换的网站分组。纯静态文件，不需要构建，不需要服务器，丢到任何静态托管上就能用。
 
-在线预览：<https://my.jhyt1.com/>
+在线预览：<https://cmy.fg.gs/>
 
 ![预览](og.jpg)
 
@@ -35,7 +35,7 @@
 | 背景图 | 电脑端 `background.jpg`，手机端 `mobile.jpg` |
 | 浏览器标签页图标 | `favicon.png` 和 `apple-touch-icon.png` |
 | 分享预览图 | `og.jpg`（1200×630） |
-| 域名和 SEO | `index.html` 里把 `my.jhyt1.com` 全部换成你的域名，`robots.txt` 和 `sitemap.xml` 同样替换 |
+| 域名和 SEO | `index.html` 里把 `cmy.fg.gs` 全部换成你的域名，`robots.txt` 和 `sitemap.xml` 同样替换 |
 
 改了 `sites.js` 里的网站后，记得把 `index.html` 中 `<noscript>` 里的那份链接列表也同步一下，那是给搜索引擎看的。
 
