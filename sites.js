@@ -29,7 +29,7 @@ const SITES = [
       { name: "图床",       url: "https://image.adbog.com", icon: "image",   color: "rose", desc: "草丛的图床：免费图片上传与外链" },
       { name: "看图",       url: "https://img.noyc.eu",     icon: "star",    color: "pink", desc: "草丛看图：二次元插画、动漫壁纸与美图分享" },
       { name: "虚拟卡",     url: "https://fk.noyc.eu",      icon: "card",    color: "orange", desc: "虚拟卡：虚拟信用卡开卡服务" },
-      { name: "服务器监控", url: "https://vps.cccw.xyz",    icon: "server",  color: "amber", desc: "服务器监控：VPS 探针与在线状态面板" },
+      { name: "服务器监控", url: "https://status.cccw.xyz",    icon: "server",  color: "amber", desc: "服务器监控：VPS 探针与在线状态面板" },
     ],
   },
 
